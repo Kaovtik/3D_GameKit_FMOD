@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
 	<object class="Workspace" id="{33230a8c-ed35-4105-ab34-4be033cc306a}">
+		<property name="builtBanksOutputDirectory">
+			<value>../../Unity_3D-Gamekit_Student_2026/Assets/Plugins/FMOD/Banks</value>
+		</property>
 		<relationship name="masterEventFolder">
 			<destination>{493a6861-ffa0-47b2-aec7-c5cdadbab4a4}</destination>
 		</relationship>
