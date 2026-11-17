@@ -220,7 +220,7 @@
 	</object>
 	<object class="EventMixerGroup" id="{00928888-ea72-4497-9be2-5c54e8029ee9}">
 		<property name="name">
-			<value>Audio 1</value>
+			<value>splash</value>
 		</property>
 		<relationship name="effectChain">
 			<destination>{b4f1ad8e-3b01-4f86-a55e-2af8807665d2}</destination>

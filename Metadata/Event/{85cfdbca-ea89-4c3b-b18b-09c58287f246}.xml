@@ -5,7 +5,7 @@
 			<value>Melee_Attack</value>
 		</property>
 		<property name="outputFormat">
-			<value>1</value>
+			<value>2</value>
 		</property>
 		<relationship name="folder">
 			<destination>{cd3ab07c-2a04-4081-a588-ce364489b6b9}</destination>
@@ -172,6 +172,7 @@
 	<object class="MixerBusEffectChain" id="{c662b8f7-f774-4810-9886-dc2ecc8e71a3}">
 		<relationship name="effects">
 			<destination>{032537d5-52bc-4404-ac80-d61b542d8855}</destination>
+			<destination>{9aac8fdf-9208-42c0-b3e0-365cf9ff3623}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{169c1c89-a088-4f7b-88a0-5433f0cbcb23}" />
@@ -264,6 +265,7 @@
 	</object>
 	<object class="MixerBusPanner" id="{dd8881e7-9618-45f9-97cb-ecd9e2cfede2}" />
 	<object class="MixerBusFader" id="{032537d5-52bc-4404-ac80-d61b542d8855}" />
+	<object class="SpatialiserEffect" id="{9aac8fdf-9208-42c0-b3e0-365cf9ff3623}" />
 	<object class="AutomationPoint" id="{3441c96f-5b93-42eb-805c-ea175090523d}">
 		<property name="position">
 			<value>0.02</value>

@@ -5,7 +5,7 @@
 			<value>Destructable_box</value>
 		</property>
 		<property name="outputFormat">
-			<value>1</value>
+			<value>2</value>
 		</property>
 		<relationship name="folder">
 			<destination>{a47d7f49-5dca-440b-844a-ff7dba279bb9}</destination>
@@ -166,6 +166,7 @@
 	<object class="MixerBusEffectChain" id="{43cdea43-8d63-4f80-b168-36ae5ad7a3e1}">
 		<relationship name="effects">
 			<destination>{e56af713-f4b8-4362-9ae3-2d04173dfcbf}</destination>
+			<destination>{a235bf44-9860-46b8-a128-11063d8f38f6}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{d8019e50-f0e4-441b-9aed-8065bf53bd39}" />
@@ -229,6 +230,7 @@
 	</object>
 	<object class="MixerBusPanner" id="{b05f9da4-9958-4629-b0e8-f9dfcfda24f0}" />
 	<object class="MixerBusFader" id="{e56af713-f4b8-4362-9ae3-2d04173dfcbf}" />
+	<object class="SpatialiserEffect" id="{a235bf44-9860-46b8-a128-11063d8f38f6}" />
 	<object class="AutomationPoint" id="{a25dd1fe-5700-4d15-bf3e-0244dde8c12a}">
 		<property name="position">
 			<value>0.059999999999999998</value>
