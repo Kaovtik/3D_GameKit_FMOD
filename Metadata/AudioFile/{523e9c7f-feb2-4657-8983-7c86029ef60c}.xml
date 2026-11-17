@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{523e9c7f-feb2-4657-8983-7c86029ef60c}">
 		<property name="assetPath">
-			<value>melee_woosh_4.wav</value>
+			<value>l&amp;m impl 1/melee_woosh_4.wav</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>
