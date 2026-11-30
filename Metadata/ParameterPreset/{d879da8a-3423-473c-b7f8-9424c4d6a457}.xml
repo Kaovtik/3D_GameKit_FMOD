@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
-	<object class="ParameterPreset" id="{ed96a897-8c04-4f09-85c5-caa719617ee7}">
+	<object class="ParameterPreset" id="{d879da8a-3423-473c-b7f8-9424c4d6a457}">
 		<property name="name">
 			<value>MeleeCombo</value>
 		</property>
 		<relationship name="folder">
-			<destination>{3cfaccb0-d67e-4362-af40-049d5b6c5512}</destination>
+			<destination>{da14127d-2dac-4ce9-b7a8-c0e3b452b78e}</destination>
 		</relationship>
 		<relationship name="parameter">
-			<destination>{26fefcfc-f7df-4ad8-afd2-cd4cebc016f8}</destination>
+			<destination>{4e1a3e68-9707-4d63-a04d-10fc917756a1}</destination>
 		</relationship>
 	</object>
-	<object class="GameParameter" id="{26fefcfc-f7df-4ad8-afd2-cd4cebc016f8}">
+	<object class="GameParameter" id="{4e1a3e68-9707-4d63-a04d-10fc917756a1}">
 		<property name="parameterType">
 			<value>1</value>
 		</property>
