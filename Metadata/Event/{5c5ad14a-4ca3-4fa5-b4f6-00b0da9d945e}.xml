@@ -209,6 +209,9 @@
 		</relationship>
 	</object>
 	<object class="EventMixerGroup" id="{0021a4d5-9325-4e94-8856-a6b1bac9484c}">
+		<property name="volume">
+			<value>-6</value>
+		</property>
 		<property name="name">
 			<value>oumph</value>
 		</property>
