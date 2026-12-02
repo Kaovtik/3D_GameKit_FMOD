@@ -8,7 +8,7 @@
 			<value>Door_Switch</value>
 		</property>
 		<property name="outputFormat">
-			<value>1</value>
+			<value>2</value>
 		</property>
 		<relationship name="folder">
 			<destination>{a47d7f49-5dca-440b-844a-ff7dba279bb9}</destination>
@@ -163,6 +163,7 @@
 	<object class="MixerBusEffectChain" id="{0698153f-de58-41d3-ab3a-053cad5c03a3}">
 		<relationship name="effects">
 			<destination>{b71a0755-0ada-4740-bf78-63de518e6521}</destination>
+			<destination>{78c8d026-7f6c-44a5-a85a-aed9bffc724f}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{e8697f75-3ed7-4b57-9221-9bce583429ab}" />
@@ -196,6 +197,7 @@
 	</object>
 	<object class="MixerBusPanner" id="{60efab20-109f-483f-a731-8a9f6c53adf6}" />
 	<object class="MixerBusFader" id="{b71a0755-0ada-4740-bf78-63de518e6521}" />
+	<object class="SpatialiserEffect" id="{78c8d026-7f6c-44a5-a85a-aed9bffc724f}" />
 	<object class="AutomationPoint" id="{fcb4ca14-e8e1-4116-ba5b-c365a10178b4}">
 		<property name="position">
 			<value>0.97499999999999987</value>
