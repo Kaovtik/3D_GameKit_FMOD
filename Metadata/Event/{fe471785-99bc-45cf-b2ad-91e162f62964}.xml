@@ -120,7 +120,10 @@
 	<object class="MixerBusPanner" id="{f978dd86-ad0a-4258-a6c4-f2a3bd983b08}" />
 	<object class="SingleSound" id="{a8cd2233-f5cb-40c5-bd07-a1d11d012b28}">
 		<property name="length">
-			<value>1.2000000000000002</value>
+			<value>1.1600000000000001</value>
+		</property>
+		<property name="timelockedOffset">
+			<value>0.040000000000000001</value>
 		</property>
 		<relationship name="fadeInCurve">
 			<destination>{bba8dfd1-f74d-4670-a88f-1de152ff0f4b}</destination>
@@ -148,7 +151,10 @@
 	</object>
 	<object class="SingleSound" id="{3a61afe7-c633-4fce-8134-208c2f9d6afc}">
 		<property name="length">
-			<value>0.75</value>
+			<value>0.70999999999999996</value>
+		</property>
+		<property name="timelockedOffset">
+			<value>0.040000000000000001</value>
 		</property>
 		<relationship name="fadeOutCurve">
 			<destination>{8884438a-8eb5-4711-9d85-90e78368dc89}</destination>
@@ -173,7 +179,7 @@
 	</object>
 	<object class="SingleSound" id="{40afe88e-cf2d-43d6-bec1-d2dbfbe4fc5b}">
 		<property name="start">
-			<value>0.12355897722272985</value>
+			<value>0.083558977222729841</value>
 		</property>
 		<property name="length">
 			<value>0.54052154195011326</value>
@@ -207,7 +213,7 @@
 	</object>
 	<object class="MultiSound" id="{6d313609-8683-4f5c-a943-b29253117fd3}">
 		<property name="length">
-			<value>1.177142857142857</value>
+			<value>1.137142857142857</value>
 		</property>
 		<relationship name="fadeOutCurve">
 			<destination>{fbeb7f11-209f-410d-bb95-fd742bcb226a}</destination>
@@ -343,7 +349,7 @@
 	</object>
 	<object class="AutomationPoint" id="{fa9cfc3f-aae7-433b-b767-1738f8e71e0c}">
 		<property name="position">
-			<value>0.050000000000000003</value>
+			<value>0.049999999999999989</value>
 		</property>
 		<property name="value">
 			<value>1</value>
@@ -351,7 +357,7 @@
 	</object>
 	<object class="AutomationPoint" id="{c4a41e03-7a18-4de5-979a-391eace44ceb}">
 		<property name="position">
-			<value>0.80000000000000004</value>
+			<value>0.76000000000000001</value>
 		</property>
 		<property name="value">
 			<value>1</value>
@@ -362,7 +368,7 @@
 	</object>
 	<object class="AutomationPoint" id="{f23e73df-9de4-4cfd-bb5e-9b43023f117d}">
 		<property name="position">
-			<value>1.2000000000000002</value>
+			<value>1.1600000000000001</value>
 		</property>
 		<property name="value">
 			<value>0</value>
@@ -376,7 +382,7 @@
 	</object>
 	<object class="AutomationPoint" id="{e4756b5c-9efb-4fc1-af1e-bb27b783d369}">
 		<property name="position">
-			<value>0.20000000000000001</value>
+			<value>0.15999999999999998</value>
 		</property>
 		<property name="value">
 			<value>1</value>
@@ -387,7 +393,7 @@
 	</object>
 	<object class="AutomationPoint" id="{e94bfd95-f2e9-42a7-aad8-e8759b732036}">
 		<property name="position">
-			<value>0.75</value>
+			<value>0.70999999999999996</value>
 		</property>
 		<property name="value">
 			<value>0</value>
@@ -396,7 +402,7 @@
 	<object class="MixerBusFader" id="{74384d1e-d0b5-4964-8cdd-341c3fdf6c04}" />
 	<object class="AutomationPoint" id="{b214f51c-417a-42cf-ae7d-e9d88a07c849}">
 		<property name="position">
-			<value>0.12355897722272985</value>
+			<value>0.083558977222729841</value>
 		</property>
 		<property name="value">
 			<value>0</value>
@@ -407,7 +413,7 @@
 	</object>
 	<object class="AutomationPoint" id="{9e0784e2-8c51-4f4d-a1d2-d06b49d9952f}">
 		<property name="position">
-			<value>0.22355897722272983</value>
+			<value>0.18355897722272979</value>
 		</property>
 		<property name="value">
 			<value>1</value>
@@ -416,7 +422,7 @@
 	<object class="MixerBusFader" id="{5ace74c6-1c25-4472-b679-99082d1c3d8c}" />
 	<object class="AutomationPoint" id="{56679a09-5cac-43c9-9639-1e7cf9ee986f}">
 		<property name="position">
-			<value>0.5</value>
+			<value>0.45999999999999991</value>
 		</property>
 		<property name="value">
 			<value>1</value>
@@ -427,7 +433,7 @@
 	</object>
 	<object class="AutomationPoint" id="{b7af267a-f978-4110-ae30-41ae5126c4a9}">
 		<property name="position">
-			<value>1.177142857142857</value>
+			<value>1.137142857142857</value>
 		</property>
 		<property name="value">
 			<value>0</value>

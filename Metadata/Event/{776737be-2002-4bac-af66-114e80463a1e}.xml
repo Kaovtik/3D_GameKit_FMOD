@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{776737be-2002-4bac-af66-114e80463a1e}">
 		<property name="name">
-			<value>Chomper</value>
+			<value>Chomper_Bite</value>
 		</property>
 		<property name="outputFormat">
 			<value>2</value>

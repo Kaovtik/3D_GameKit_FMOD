@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{f047d8ff-5daa-4b0a-a374-319e1c59caae}">
 		<property name="assetPath">
-			<value>finished sounds/pushing_box.wav</value>
+			<value>l&amp;m impl 1/pushing_box.wav</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>
