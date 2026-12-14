@@ -57,7 +57,7 @@
 			<destination>{8b33e291-62bc-4abf-bce6-f176478502dc}</destination>
 		</relationship>
 		<relationship name="output">
-			<destination>{3d42e808-f626-499c-9577-bf67edac6399}</destination>
+			<destination>{d9d5040b-63e6-475d-9aed-478695e52793}</destination>
 		</relationship>
 	</object>
 	<object class="EventAutomatableProperties" id="{5253d846-b9a2-4611-aa36-dfa10a6627e7}" />

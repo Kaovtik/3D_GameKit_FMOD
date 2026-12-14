@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{866c3818-88eb-4987-9eb7-8b990ce4f496}">
+		<property name="name">
+			<value>WindStrength</value>
+		</property>
+		<relationship name="folder">
+			<destination>{da14127d-2dac-4ce9-b7a8-c0e3b452b78e}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{425d461a-ecbf-45b2-8b7e-822d6b5c6644}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{425d461a-ecbf-45b2-8b7e-822d6b5c6644}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+		<relationship name="modulators">
+			<destination>{4ba10e6f-fbe1-4441-af66-faced91b8390}</destination>
+		</relationship>
+	</object>
+	<object class="SeekModulator" id="{4ba10e6f-fbe1-4441-af66-faced91b8390}">
+		<property name="nameOfPropertyBeingModulated">
+			<value>cursorPosition</value>
+		</property>
+		<property name="speedAscending">
+			<value>0.57999998331069946</value>
+		</property>
+	</object>
+</objects>

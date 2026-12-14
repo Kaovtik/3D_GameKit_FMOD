@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="MixerReturn" id="{d4fb7196-9421-4f1e-8b87-fa92b8f6885c}">
+		<property name="name">
+			<value>CaveReverb</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{d6252924-c020-4c2e-99a8-9a4014dd12a2}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{8959f29c-6523-451d-a7f0-d1e9f2d15a19}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{3d42e808-f626-499c-9577-bf67edac6399}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{d6252924-c020-4c2e-99a8-9a4014dd12a2}">
+		<relationship name="effects">
+			<destination>{f84be989-1868-4300-a176-45a592ec2fde}</destination>
+			<destination>{3c15e81d-4cc2-4918-8273-910c4a96be34}</destination>
+			<destination>{e0603229-72bd-47ed-9832-65834d571493}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{8959f29c-6523-451d-a7f0-d1e9f2d15a19}" />
+	<object class="MixerBusFader" id="{f84be989-1868-4300-a176-45a592ec2fde}" />
+	<object class="SFXReverbEffect" id="{3c15e81d-4cc2-4918-8273-910c4a96be34}" />
+	<object class="DelayEffect" id="{e0603229-72bd-47ed-9832-65834d571493}" />
+</objects>
