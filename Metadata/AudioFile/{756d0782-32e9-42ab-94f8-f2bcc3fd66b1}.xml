@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{756d0782-32e9-42ab-94f8-f2bcc3fd66b1}">
 		<property name="assetPath">
-			<value>AMB_birds.wav</value>
+			<value>l&amp;m impl 1/AMB_birds.wav</value>
 		</property>
 		<property name="isStreaming">
 			<value>true</value>

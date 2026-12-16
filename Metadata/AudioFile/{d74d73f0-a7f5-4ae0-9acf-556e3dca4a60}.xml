@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{d74d73f0-a7f5-4ae0-9acf-556e3dca4a60}">
 		<property name="assetPath">
-			<value>AMB_cave_water_5.wav</value>
+			<value>l&amp;m impl 1/AMB_cave_water_5.wav</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>

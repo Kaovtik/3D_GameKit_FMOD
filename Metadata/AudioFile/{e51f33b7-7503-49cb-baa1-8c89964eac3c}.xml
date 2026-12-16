@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{e51f33b7-7503-49cb-baa1-8c89964eac3c}">
 		<property name="assetPath">
-			<value>AMB_wind.wav</value>
+			<value>l&amp;m impl 1/AMB_wind.wav</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>
