@@ -5,7 +5,7 @@
 			<value>Green Light 1</value>
 		</property>
 		<property name="name">
-			<value>Acid Pool</value>
+			<value>Acid</value>
 		</property>
 		<relationship name="folder">
 			<destination>{018769d4-2e8c-46a6-ab98-96bcc68fa4ee}</destination>
