@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{2156e256-f553-4d3b-86fc-48617ab045be}">
 		<property name="assetPath">
-			<value>trimmer_loop.wav</value>
+			<value>l&amp;m impl 1/trimmer_loop.wav</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>

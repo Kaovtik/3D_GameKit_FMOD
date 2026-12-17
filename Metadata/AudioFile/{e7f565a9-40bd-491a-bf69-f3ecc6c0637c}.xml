@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{e7f565a9-40bd-491a-bf69-f3ecc6c0637c}">
 		<property name="assetPath">
-			<value>steam_stage_1.wav</value>
+			<value>l&amp;m impl 1/steam_stage_1.wav</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>

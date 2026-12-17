@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{56996b71-7aa4-4068-b4ec-560c4df30df7}">
 		<property name="assetPath">
-			<value>electric_deescalate_3.wav</value>
+			<value>l&amp;m impl 1/electric_deescalate_3.wav</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>

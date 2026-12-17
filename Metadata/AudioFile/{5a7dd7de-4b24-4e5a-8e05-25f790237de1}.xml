@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{5a7dd7de-4b24-4e5a-8e05-25f790237de1}">
 		<property name="assetPath">
-			<value>electric_boogie.wav</value>
+			<value>l&amp;m impl 1/electric_boogie.wav</value>
 		</property>
 		<property name="isStreaming">
 			<value>true</value>

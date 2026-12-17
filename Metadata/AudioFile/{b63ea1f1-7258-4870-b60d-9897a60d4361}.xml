@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{b63ea1f1-7258-4870-b60d-9897a60d4361}">
 		<property name="assetPath">
-			<value>take_damage_10.wav</value>
+			<value>l&amp;m impl 1/take_damage_10.wav</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>
