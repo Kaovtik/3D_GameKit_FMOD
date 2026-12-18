@@ -5,7 +5,7 @@
 			<value>A simple one-shot 2D sound for when the player activates a pressure plate.</value>
 		</property>
 		<property name="name">
-			<value>Pressure_Pad</value>
+			<value>Pressure_Plate</value>
 		</property>
 		<property name="outputFormat">
 			<value>1</value>
