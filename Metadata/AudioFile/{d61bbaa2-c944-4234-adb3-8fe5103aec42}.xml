@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{d61bbaa2-c944-4234-adb3-8fe5103aec42}">
+		<property name="assetPath">
+			<value>Boulonger/WATRSplsh_Water_SplashWLog_SS_MKH416_Shotgun_04.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>192</value>
+		</property>
+		<property name="channelCount">
+			<value>1</value>
+		</property>
+		<property name="length">
+			<value>1.1819270833333333</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{a6f82e77-f241-4e54-a0e2-526b1c47af74}</destination>
+		</relationship>
+	</object>
+</objects>
