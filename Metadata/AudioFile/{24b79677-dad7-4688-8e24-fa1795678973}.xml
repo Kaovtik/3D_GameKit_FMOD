@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{24b79677-dad7-4688-8e24-fa1795678973}">
+		<property name="assetPath">
+			<value>Stadsmuseet/LETHRImpt_Bags_SS_Shotgun_07.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>1</value>
+		</property>
+		<property name="length">
+			<value>0.77632653061224488</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{a6f82e77-f241-4e54-a0e2-526b1c47af74}</destination>
+		</relationship>
+	</object>
+</objects>

@@ -139,6 +139,9 @@
 		<property name="looping">
 			<value>true</value>
 		</property>
+		<relationship name="fadeInCurve">
+			<destination>{9b5183c6-6094-4ee7-9656-337b73260cef}</destination>
+		</relationship>
 		<relationship name="fadeOutCurve">
 			<destination>{c712ce34-f312-4f24-927e-5317b56ca4c6}</destination>
 		</relationship>
@@ -290,6 +293,14 @@
 			<destination>{b2725fb7-0ac5-436c-bde4-662a73b8b21e}</destination>
 		</relationship>
 	</object>
+	<object class="FadeCurve" id="{9b5183c6-6094-4ee7-9656-337b73260cef}">
+		<relationship name="startPoint">
+			<destination>{ce95e849-94f3-41f8-89de-faea5cfbe36d}</destination>
+		</relationship>
+		<relationship name="endPoint">
+			<destination>{26d2eda5-cb14-439f-a2e5-0ea65cb449df}</destination>
+		</relationship>
+	</object>
 	<object class="FadeCurve" id="{c712ce34-f312-4f24-927e-5317b56ca4c6}">
 		<relationship name="startPoint">
 			<destination>{7e5c529e-6d0f-46fa-8e77-26d69067b595}</destination>
@@ -398,6 +409,25 @@
 		</property>
 		<property name="value">
 			<value>0</value>
+		</property>
+	</object>
+	<object class="AutomationPoint" id="{ce95e849-94f3-41f8-89de-faea5cfbe36d}">
+		<property name="position">
+			<value>0.30000000000000004</value>
+		</property>
+		<property name="value">
+			<value>0</value>
+		</property>
+		<property name="curveShape">
+			<value>-0.2547189</value>
+		</property>
+	</object>
+	<object class="AutomationPoint" id="{26d2eda5-cb14-439f-a2e5-0ea65cb449df}">
+		<property name="position">
+			<value>0.82598639455782308</value>
+		</property>
+		<property name="value">
+			<value>1</value>
 		</property>
 	</object>
 	<object class="AutomationPoint" id="{7e5c529e-6d0f-46fa-8e77-26d69067b595}">

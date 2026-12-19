@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{5dae375b-2a1b-4dc3-9aed-0b5138217264}">
+		<property name="assetPath">
+			<value>Witch/CLOTHMvmt_Quick_SS_Stereo_09.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>0.38505668934240361</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{a6f82e77-f241-4e54-a0e2-526b1c47af74}</destination>
+		</relationship>
+	</object>
+</objects>

@@ -180,7 +180,7 @@
 	</object>
 	<object class="EventMixerGroup" id="{144c6b6a-0b74-44de-9044-2a61eceaf281}">
 		<property name="volume">
-			<value>-4.5</value>
+			<value>-11</value>
 		</property>
 		<property name="name">
 			<value>grass</value>
@@ -309,6 +309,7 @@
 	<object class="MixerBusEffectChain" id="{3e5b4717-c59a-4e8b-a95f-0255cb9d7b04}">
 		<relationship name="effects">
 			<destination>{a1b60aa0-dcc9-4c34-89b7-5d3bb0e95578}</destination>
+			<destination>{b5227f1e-7ca2-4bd6-975b-567faf061e9c}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{754dbfae-a07f-44fa-82f3-c7797f814775}" />
@@ -403,13 +404,24 @@
 	<object class="MixerBusFader" id="{ca295acd-1d2a-44b4-8365-6a46870efd5b}" />
 	<object class="SpatialiserEffect" id="{c707a8ff-41a6-4dc3-8a8b-c2212e31b135}" />
 	<object class="MixerBusFader" id="{a1b60aa0-dcc9-4c34-89b7-5d3bb0e95578}" />
+	<object class="MultibandEqEffect" id="{b5227f1e-7ca2-4bd6-975b-567faf061e9c}">
+		<property name="filterTypeA">
+			<value>5</value>
+		</property>
+		<property name="frequencyA">
+			<value>32.8841705</value>
+		</property>
+		<property name="qualityA">
+			<value>0.100000001</value>
+		</property>
+	</object>
 	<object class="MixerBusFader" id="{d1cb6754-ef71-4d9e-9939-566478d05ace}" />
 	<object class="MultibandEqEffect" id="{82916f46-ab68-45ea-9dd2-a34d360e9b26}">
 		<property name="frequencyA">
-			<value>6346.44238</value>
+			<value>21999.9902</value>
 		</property>
 		<property name="qualityA">
-			<value>0.63374567</value>
+			<value>0.100000001</value>
 		</property>
 	</object>
 	<object class="MixerBusFader" id="{1a3efbd3-332d-4374-a7f0-3b2c3f166ed7}" />

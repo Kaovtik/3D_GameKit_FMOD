@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{50784463-c3eb-4124-b8c2-201f8ba83aee}">
+		<property name="assetPath">
+			<value>Stadsmuseet/METLImpt_Chest_Shutting_SS_Geofon_02.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>1</value>
+		</property>
+		<property name="length">
+			<value>0.94240362811791378</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{a6f82e77-f241-4e54-a0e2-526b1c47af74}</destination>
+		</relationship>
+	</object>
+</objects>

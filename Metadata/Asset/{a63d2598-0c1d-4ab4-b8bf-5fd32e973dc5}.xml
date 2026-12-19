@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="EncodableAsset" id="{a63d2598-0c1d-4ab4-b8bf-5fd32e973dc5}">
+		<property name="assetPath">
+			<value>Stadsmuseet/</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{a6f82e77-f241-4e54-a0e2-526b1c47af74}</destination>
+		</relationship>
+	</object>
+</objects>
