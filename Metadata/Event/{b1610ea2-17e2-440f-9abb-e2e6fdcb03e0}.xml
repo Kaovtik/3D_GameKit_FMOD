@@ -110,8 +110,11 @@
 		</relationship>
 	</object>
 	<object class="EventMixerGroup" id="{c819bf11-5996-4301-9c8c-ab99029537fa}">
+		<property name="volume">
+			<value>10</value>
+		</property>
 		<property name="name">
-			<value>Audio 1</value>
+			<value>wind</value>
 		</property>
 		<relationship name="effectChain">
 			<destination>{c3b8fb99-73c4-407e-ba9c-ed9fdecb3d16}</destination>

@@ -120,7 +120,7 @@
 	</object>
 	<object class="EventMixerGroup" id="{241b983f-2259-4da6-8a8e-669c2622ad84}">
 		<property name="volume">
-			<value>-2</value>
+			<value>4.5</value>
 		</property>
 		<property name="name">
 			<value>water drops</value>
@@ -148,7 +148,7 @@
 	</object>
 	<object class="EventMixerGroup" id="{15f270cf-681f-4ac3-8c33-790979c64a2e}">
 		<property name="volume">
-			<value>-17</value>
+			<value>-6</value>
 		</property>
 		<property name="name">
 			<value>rock debris</value>
