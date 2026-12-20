@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{164c04eb-2ec0-485b-ae67-658c8796c4bc}">
+		<property name="color">
+			<value>Red Light 2</value>
+		</property>
 		<property name="name">
 			<value>Punch_Attack</value>
 		</property>
@@ -56,7 +59,7 @@
 			<destination>{ede70ba2-cea9-47a9-984a-2fb0659dfbdc}</destination>
 		</relationship>
 		<relationship name="output">
-			<destination>{3d42e808-f626-499c-9577-bf67edac6399}</destination>
+			<destination>{199c1122-a5f8-4383-9770-3277c21a2985}</destination>
 		</relationship>
 	</object>
 	<object class="EventAutomatableProperties" id="{e02c1672-e3ee-4113-887b-0d2bd6505c9d}" />

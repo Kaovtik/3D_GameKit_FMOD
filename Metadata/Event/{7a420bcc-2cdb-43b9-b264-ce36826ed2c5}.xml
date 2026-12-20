@@ -4,6 +4,9 @@
 		<property name="note">
 			<value>A simple one-shot 2D sound for when the player activates a pressure plate.</value>
 		</property>
+		<property name="color">
+			<value>Yellow Light 1</value>
+		</property>
 		<property name="name">
 			<value>Pressure_Plate</value>
 		</property>
@@ -58,7 +61,7 @@
 			<destination>{e582d978-457a-4614-acae-6dd36c19a0b5}</destination>
 		</relationship>
 		<relationship name="output">
-			<destination>{d9d5040b-63e6-475d-9aed-478695e52793}</destination>
+			<destination>{2eeb8463-dcea-44de-b468-e46fb44942f3}</destination>
 		</relationship>
 	</object>
 	<object class="EventAutomatableProperties" id="{368c2ec0-9a27-4310-9bc3-2e8f9a4b3f19}" />
@@ -123,6 +126,9 @@
 		</relationship>
 	</object>
 	<object class="EventMixerGroup" id="{4d1586cf-0b91-45fb-9559-7b0c49c08924}">
+		<property name="volume">
+			<value>-10</value>
+		</property>
 		<property name="name">
 			<value>Audio 1</value>
 		</property>
@@ -148,6 +154,9 @@
 		</relationship>
 	</object>
 	<object class="EventMixerGroup" id="{24d50a6c-23f2-4ff8-954c-9d7a46fd52fd}">
+		<property name="volume">
+			<value>-10</value>
+		</property>
 		<property name="name">
 			<value>Audio 2</value>
 		</property>
@@ -170,6 +179,9 @@
 		</relationship>
 	</object>
 	<object class="EventMixerGroup" id="{563f79bf-f131-472b-8df2-b6017f008040}">
+		<property name="volume">
+			<value>-10</value>
+		</property>
 		<property name="name">
 			<value>Audio 3</value>
 		</property>

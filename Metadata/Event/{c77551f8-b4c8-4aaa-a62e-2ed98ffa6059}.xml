@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{c77551f8-b4c8-4aaa-a62e-2ed98ffa6059}">
+		<property name="color">
+			<value>Green Light 2</value>
+		</property>
 		<property name="name">
 			<value>AMB_Acid_Pool</value>
 		</property>
@@ -54,7 +57,7 @@
 			<destination>{7d18cc40-1d96-4dab-8739-a0b7d7df43a0}</destination>
 		</relationship>
 		<relationship name="output">
-			<destination>{3d42e808-f626-499c-9577-bf67edac6399}</destination>
+			<destination>{d1ec38dc-0164-4069-8983-ac66dc0da3a4}</destination>
 		</relationship>
 	</object>
 	<object class="EventAutomatableProperties" id="{6e2c9c8d-da29-4394-b21b-10d7f7766085}" />
@@ -110,6 +113,9 @@
 		</relationship>
 	</object>
 	<object class="EventMixerGroup" id="{453fcc91-c69b-455b-ac79-0615c455ca06}">
+		<property name="volume">
+			<value>-10</value>
+		</property>
 		<property name="name">
 			<value>acid</value>
 		</property>

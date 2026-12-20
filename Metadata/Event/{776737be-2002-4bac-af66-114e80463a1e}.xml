@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{776737be-2002-4bac-af66-114e80463a1e}">
+		<property name="color">
+			<value>Red Light 1</value>
+		</property>
 		<property name="name">
 			<value>Chomper_Bite</value>
 		</property>
@@ -53,7 +56,7 @@
 			<destination>{ec81e6da-98eb-4ef7-9853-f9ecf5028307}</destination>
 		</relationship>
 		<relationship name="output">
-			<destination>{d9d5040b-63e6-475d-9aed-478695e52793}</destination>
+			<destination>{199c1122-a5f8-4383-9770-3277c21a2985}</destination>
 		</relationship>
 	</object>
 	<object class="EventAutomatableProperties" id="{7f96369d-96cc-4338-ac12-552c1d2c73b4}" />

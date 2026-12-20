@@ -4,6 +4,9 @@
 		<property name="note">
 			<value>A simple one-shot 2D sound for when the door lights up after picking up the first key as well as when the player lights up crystal switches.</value>
 		</property>
+		<property name="color">
+			<value>Yellow Light 1</value>
+		</property>
 		<property name="name">
 			<value>Door_Switch</value>
 		</property>
@@ -57,7 +60,7 @@
 			<destination>{8b33e291-62bc-4abf-bce6-f176478502dc}</destination>
 		</relationship>
 		<relationship name="output">
-			<destination>{d9d5040b-63e6-475d-9aed-478695e52793}</destination>
+			<destination>{2eeb8463-dcea-44de-b468-e46fb44942f3}</destination>
 		</relationship>
 	</object>
 	<object class="EventAutomatableProperties" id="{5253d846-b9a2-4611-aa36-dfa10a6627e7}" />

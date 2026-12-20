@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="MixerGroup" id="{2eeb8463-dcea-44de-b468-e46fb44942f3}">
+		<property name="color">
+			<value>Yellow</value>
+		</property>
+		<property name="name">
+			<value>Object</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{ac301653-3d44-43da-8f3f-d266e6a5226c}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{260bee73-72d6-4e55-94db-67af83eec87f}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{d9d5040b-63e6-475d-9aed-478695e52793}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{ac301653-3d44-43da-8f3f-d266e6a5226c}">
+		<relationship name="effects">
+			<destination>{e0fc86a9-d6a1-494a-8f2c-1f125e9b8f1f}</destination>
+			<destination>{3ccc86d4-0f7b-494c-93b0-e0cf7ff5f34e}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{260bee73-72d6-4e55-94db-67af83eec87f}" />
+	<object class="MixerSend" id="{e0fc86a9-d6a1-494a-8f2c-1f125e9b8f1f}">
+		<property name="inputFormat">
+			<value>2</value>
+		</property>
+		<relationship name="mixerReturn">
+			<destination>{d4fb7196-9421-4f1e-8b87-fa92b8f6885c}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusFader" id="{3ccc86d4-0f7b-494c-93b0-e0cf7ff5f34e}" />
+</objects>

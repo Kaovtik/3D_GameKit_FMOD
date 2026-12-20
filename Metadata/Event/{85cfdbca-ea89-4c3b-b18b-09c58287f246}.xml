@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{85cfdbca-ea89-4c3b-b18b-09c58287f246}">
+		<property name="color">
+			<value>Purple Light 1</value>
+		</property>
 		<property name="name">
 			<value>Melee_Attack</value>
 		</property>
@@ -63,7 +66,7 @@
 			<destination>{8e386a1a-ebc5-4995-820c-a17d3883361a}</destination>
 		</relationship>
 		<relationship name="output">
-			<destination>{d9d5040b-63e6-475d-9aed-478695e52793}</destination>
+			<destination>{1254610f-673b-4633-97ba-e30dd8fd9daa}</destination>
 		</relationship>
 	</object>
 	<object class="EventAutomatableProperties" id="{53517003-6c7c-4852-8c1c-565df2b1f1ef}" />

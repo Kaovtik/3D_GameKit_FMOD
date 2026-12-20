@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{2c915673-c38b-44ca-aa5a-1b5c39b3af94}">
+		<property name="color">
+			<value>Red Light 1</value>
+		</property>
 		<property name="name">
 			<value>Spitter</value>
 		</property>
@@ -54,7 +57,7 @@
 			<destination>{3d926860-520c-4652-8acd-56fd0b811587}</destination>
 		</relationship>
 		<relationship name="output">
-			<destination>{d9d5040b-63e6-475d-9aed-478695e52793}</destination>
+			<destination>{199c1122-a5f8-4383-9770-3277c21a2985}</destination>
 		</relationship>
 	</object>
 	<object class="EventAutomatableProperties" id="{5095dfef-702a-4392-a410-352ffe83a15c}" />

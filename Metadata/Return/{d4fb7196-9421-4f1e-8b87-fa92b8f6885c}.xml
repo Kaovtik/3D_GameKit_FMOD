@@ -23,6 +23,17 @@
 	</object>
 	<object class="MixerBusPanner" id="{8959f29c-6523-451d-a7f0-d1e9f2d15a19}" />
 	<object class="MixerBusFader" id="{f84be989-1868-4300-a176-45a592ec2fde}" />
-	<object class="SFXReverbEffect" id="{3c15e81d-4cc2-4918-8273-910c4a96be34}" />
-	<object class="DelayEffect" id="{e0603229-72bd-47ed-9832-65834d571493}" />
+	<object class="SFXReverbEffect" id="{3c15e81d-4cc2-4918-8273-910c4a96be34}">
+		<property name="decayTime">
+			<value>900</value>
+		</property>
+		<property name="wetLevel">
+			<value>4</value>
+		</property>
+	</object>
+	<object class="DelayEffect" id="{e0603229-72bd-47ed-9832-65834d571493}">
+		<property name="level">
+			<value>-8.5</value>
+		</property>
+	</object>
 </objects>

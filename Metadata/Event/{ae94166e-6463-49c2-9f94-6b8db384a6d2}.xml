@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{ae94166e-6463-49c2-9f94-6b8db384a6d2}">
+		<property name="color">
+			<value>Purple Light 1</value>
+		</property>
 		<property name="name">
 			<value>Respawn</value>
 		</property>
@@ -54,7 +57,7 @@
 			<destination>{8fa7ae87-d816-4f79-ae32-f282ca842d28}</destination>
 		</relationship>
 		<relationship name="output">
-			<destination>{3d42e808-f626-499c-9577-bf67edac6399}</destination>
+			<destination>{199c1122-a5f8-4383-9770-3277c21a2985}</destination>
 		</relationship>
 	</object>
 	<object class="EventAutomatableProperties" id="{d9cf632b-d311-428f-b64e-e667b60ff483}" />

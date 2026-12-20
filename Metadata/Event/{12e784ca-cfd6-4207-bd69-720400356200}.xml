@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{12e784ca-cfd6-4207-bd69-720400356200}">
+		<property name="color">
+			<value>Red Light 2</value>
+		</property>
 		<property name="name">
 			<value>Death</value>
 		</property>
@@ -53,7 +56,7 @@
 			<destination>{c23c786e-d7da-45b8-bba0-fdd7c708d964}</destination>
 		</relationship>
 		<relationship name="output">
-			<destination>{3d42e808-f626-499c-9577-bf67edac6399}</destination>
+			<destination>{199c1122-a5f8-4383-9770-3277c21a2985}</destination>
 		</relationship>
 	</object>
 	<object class="EventAutomatableProperties" id="{60b92e8b-5ebe-46f6-881a-cbd2ed1441ce}" />

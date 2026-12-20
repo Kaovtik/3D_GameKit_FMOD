@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{3665fb0b-7d90-4902-b484-d2c2bc9582c0}">
+		<property name="color">
+			<value>Yellow Light 1</value>
+		</property>
 		<property name="name">
 			<value>Pickup_Health</value>
 		</property>
@@ -56,7 +59,7 @@
 			<destination>{4a3bee9f-af8c-4755-a0a9-b02dd769e33c}</destination>
 		</relationship>
 		<relationship name="output">
-			<destination>{d9d5040b-63e6-475d-9aed-478695e52793}</destination>
+			<destination>{2eeb8463-dcea-44de-b468-e46fb44942f3}</destination>
 		</relationship>
 	</object>
 	<object class="EventAutomatableProperties" id="{dc2017a6-bd07-4878-b5b4-bf4405373904}" />

@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{ee4ea459-e4d4-4140-a312-2a1980efb59c}">
+		<property name="color">
+			<value>Yellow Light 1</value>
+		</property>
 		<property name="name">
 			<value>Key_Pickup</value>
 		</property>
@@ -55,7 +58,7 @@
 			<destination>{1dfcb596-cd2a-42f0-9e62-303f6a39e451}</destination>
 		</relationship>
 		<relationship name="output">
-			<destination>{3d42e808-f626-499c-9577-bf67edac6399}</destination>
+			<destination>{2eeb8463-dcea-44de-b468-e46fb44942f3}</destination>
 		</relationship>
 	</object>
 	<object class="EventAutomatableProperties" id="{4840a3bc-925f-4a29-ad3e-152bb7ebfac1}" />

@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{fecb8254-510e-4905-a7c7-232754d72091}">
+		<property name="color">
+			<value>Green Light 2</value>
+		</property>
 		<property name="name">
 			<value>AMB_Cave</value>
 		</property>
@@ -85,6 +88,9 @@
 		</relationship>
 	</object>
 	<object class="EventMixerMaster" id="{d8978793-6c18-457c-bf92-7f521954b787}">
+		<relationship name="modulators">
+			<destination>{15ff70af-7ae8-4064-a91e-00beca1ece39}</destination>
+		</relationship>
 		<relationship name="effectChain">
 			<destination>{5f83e4c3-a117-4ca7-ae0f-ea6cc13509ac}</destination>
 		</relationship>
@@ -177,6 +183,20 @@
 			<destination>{78a6cf36-b13e-455d-a17b-d402e70fd98e}</destination>
 		</relationship>
 	</object>
+	<object class="ADSRModulator" id="{15ff70af-7ae8-4064-a91e-00beca1ece39}">
+		<property name="nameOfPropertyBeingModulated">
+			<value>volume</value>
+		</property>
+		<property name="initialValue">
+			<value>-80</value>
+		</property>
+		<property name="releaseTime">
+			<value>3000</value>
+		</property>
+		<property name="finalValue">
+			<value>-80</value>
+		</property>
+	</object>
 	<object class="MixerBusEffectChain" id="{5f83e4c3-a117-4ca7-ae0f-ea6cc13509ac}">
 		<relationship name="effects">
 			<destination>{9f0bbf4a-d4bc-46c8-883f-70585edcca8f}</destination>
@@ -219,7 +239,7 @@
 	<object class="MixerBusPanner" id="{10a0ae44-a4c3-428f-bce3-4cfab59f547d}" />
 	<object class="MixerSend" id="{9f0bbf4a-d4bc-46c8-883f-70585edcca8f}">
 		<property name="level">
-			<value>-25</value>
+			<value>-13.5</value>
 		</property>
 		<property name="inputFormat">
 			<value>1</value>

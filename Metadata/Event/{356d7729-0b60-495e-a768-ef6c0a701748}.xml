@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{356d7729-0b60-495e-a768-ef6c0a701748}">
+		<property name="color">
+			<value>Red Light 1</value>
+		</property>
 		<property name="name">
 			<value>Shared_Spotted</value>
 		</property>
@@ -53,7 +56,7 @@
 			<destination>{843933db-5b67-4d32-83ac-2205ade0905f}</destination>
 		</relationship>
 		<relationship name="output">
-			<destination>{3d42e808-f626-499c-9577-bf67edac6399}</destination>
+			<destination>{199c1122-a5f8-4383-9770-3277c21a2985}</destination>
 		</relationship>
 	</object>
 	<object class="EventAutomatableProperties" id="{2f73fa23-adb7-4dc8-bd3f-9f5075b19c64}" />

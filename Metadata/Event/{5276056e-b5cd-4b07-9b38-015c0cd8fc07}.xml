@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{5276056e-b5cd-4b07-9b38-015c0cd8fc07}">
+		<property name="color">
+			<value>Red Light 2</value>
+		</property>
 		<property name="name">
 			<value>Walk</value>
 		</property>
@@ -54,7 +57,7 @@
 			<destination>{d195e66e-81a3-4952-9a4e-9a3f0002c38e}</destination>
 		</relationship>
 		<relationship name="output">
-			<destination>{3d42e808-f626-499c-9577-bf67edac6399}</destination>
+			<destination>{199c1122-a5f8-4383-9770-3277c21a2985}</destination>
 		</relationship>
 	</object>
 	<object class="EventAutomatableProperties" id="{be07e3b7-c0a2-4c81-8f91-0ea35834e0e7}">

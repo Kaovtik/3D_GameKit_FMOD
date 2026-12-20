@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{4e61e0d0-c5a5-4f4e-9198-7b6f09354c93}">
+		<property name="color">
+			<value>Purple Light 2</value>
+		</property>
 		<property name="name">
 			<value>Damage</value>
 		</property>
@@ -53,7 +56,7 @@
 			<destination>{44bbdfdf-c207-4c7d-9b74-5d4aeb7ba45f}</destination>
 		</relationship>
 		<relationship name="output">
-			<destination>{3d42e808-f626-499c-9577-bf67edac6399}</destination>
+			<destination>{1254610f-673b-4633-97ba-e30dd8fd9daa}</destination>
 		</relationship>
 	</object>
 	<object class="EventAutomatableProperties" id="{3c7aecf1-7cc7-46fe-bd40-3b719fc513a5}" />

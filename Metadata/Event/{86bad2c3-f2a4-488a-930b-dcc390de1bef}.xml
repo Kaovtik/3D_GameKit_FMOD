@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{86bad2c3-f2a4-488a-930b-dcc390de1bef}">
+		<property name="color">
+			<value>Red Light 1</value>
+		</property>
 		<property name="name">
 			<value>Shared_Running</value>
 		</property>
@@ -54,7 +57,7 @@
 			<destination>{27fbcdeb-19cf-4cdf-920e-3890d44d37fc}</destination>
 		</relationship>
 		<relationship name="output">
-			<destination>{d9d5040b-63e6-475d-9aed-478695e52793}</destination>
+			<destination>{199c1122-a5f8-4383-9770-3277c21a2985}</destination>
 		</relationship>
 	</object>
 	<object class="EventAutomatableProperties" id="{e6c05da9-8ef2-40d2-907a-a0537a2d138f}">

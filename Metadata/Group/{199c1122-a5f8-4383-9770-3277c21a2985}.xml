@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="MixerGroup" id="{199c1122-a5f8-4383-9770-3277c21a2985}">
+		<property name="color">
+			<value>Red</value>
+		</property>
+		<property name="name">
+			<value>Enemies</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{9bf1ed33-1800-446e-aa65-eaaf8963607c}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{ffd441d4-cacc-464a-8620-61186323fc48}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{d9d5040b-63e6-475d-9aed-478695e52793}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{9bf1ed33-1800-446e-aa65-eaaf8963607c}">
+		<relationship name="effects">
+			<destination>{7a71b3f8-9934-42f3-8cb4-f4badbeed7da}</destination>
+			<destination>{aa2e1c24-9c0d-48fd-a50e-863ba0c44361}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{ffd441d4-cacc-464a-8620-61186323fc48}" />
+	<object class="MixerSend" id="{7a71b3f8-9934-42f3-8cb4-f4badbeed7da}">
+		<property name="inputFormat">
+			<value>2</value>
+		</property>
+		<relationship name="mixerReturn">
+			<destination>{d4fb7196-9421-4f1e-8b87-fa92b8f6885c}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusFader" id="{aa2e1c24-9c0d-48fd-a50e-863ba0c44361}" />
+</objects>
